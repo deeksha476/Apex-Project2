@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intermediate HTML CSS JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Intermediate HTML, CSS & JavaScript Project</h1>
+    </header>
+
+    
+   
+
+    <!-- Contact Form -->
+    <section class="form-section">
+
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <label>Name</label>
+            <input type="text" id="name" placeholder="Enter Your Name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter Your Email">
+
+            <label>Message</label>
+            <textarea id="message" placeholder="Enter Message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="error"></p>
+
+    </section>
+
+    <!-- To Do List -->
+    <section class="todo">
+
+        <h2>To-Do List</h2>
+
+        <input type="text" id="task" placeholder="Enter Task">
+
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="list"></ul>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
